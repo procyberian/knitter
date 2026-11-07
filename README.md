@@ -5,6 +5,7 @@ Package manager for The PSD
 - remote installation
 - local source code archive builder - installation
 - cluster management for building and installing packages
+- archive discovery from remote and local forges
 
 ## Forge platforms
 
